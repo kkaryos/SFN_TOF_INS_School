@@ -31,8 +31,7 @@ This installs the required software and adds the **Python (mcstas)** Jupyter ker
 ## 4. Start the exercises
 
 In the JupyterLab file browser, open `SFN_TOF_INS_School` and double-click:
-
-**`indirect_geometry_spectrometer_student_workbook.ipynb`**
+Start filling in the exercises in **./fill_in**
 
 Select **Python (mcstas)** in the notebook's kernel menu (top right). Run cells with **Shift + Enter**.
 
