@@ -28,7 +28,10 @@ bash setup_sfn_school_visa_v2.sh
 
 This installs the required software and adds the **Python (mcstas)** Jupyter kernel.
 
-## 4. Start the exercises
+## 4. Reload the browser window 
+To restart your instance
+
+## 5. Start the exercises
 
 In the JupyterLab file browser, open `SFN_TOF_INS_School` and double-click:
 Start filling in the exercises in **./fill_in**
