@@ -2,7 +2,12 @@ An illustration of the instrument here : https://fantastic.karyos.eu/
 
 https://mac-pro.tailcbe442.ts.net:10000/
 
+# Usefull links
+## McStas component manual:
+https://mcstas.org/download/components/current/mcdoc.html
 
+## McStasScript
+https://panosc-vinyl.github.io/McStasScript/tutorial/McStasScript_tutorial_1_the_basics.html
 
 # Getting started on VISA Jupyter
 
